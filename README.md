@@ -4,7 +4,7 @@ I’m an economist and data scientist focused on demand forecasting, pricing and
 
 ## Portfolio
 
-[View my business and data analytics portfolio](https://portfolio.jorgesuarez-ca.chatgpt.site/)
+[View my business and data analytics portfolio](https://jorgesuarez-ca.github.io/)
 
 ## Connect
 
